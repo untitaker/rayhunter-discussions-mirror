@@ -1,0 +1,71 @@
+{
+  "id": "D_kwDOKrJqmc4AsFV0",
+  "number": 1213,
+  "title": "Flipper One 5G M.2 Modem - Quectel RM520N-GL",
+  "body": "### What's your idea?\n\nWould someone be able to write a Rayhunter project for the upcoming Flipper One's M.2 5G modem?\n\n### Prerequisites\n\n- [X] I have read [CONTRIBUTING.md](https://github.com/EFForg/rayhunter/blob/main/CONTRIBUTING.md)\n- [X] No generative AI (including LLMs) tools were used to write this post.",
+  "author": {
+    "login": "bedizen80",
+    "avatar_url": "https://avatars.githubusercontent.com/u/30185760?v=4",
+    "url": "https://github.com/bedizen80"
+  },
+  "created_at": "2026-12-14T17:33:46Z",
+  "updated_at": "2026-12-14T17:33:46Z",
+  "closed": false,
+  "locked": false,
+  "url": "https://github.com/EFForg/rayhunter/discussions/1213",
+  "category": {
+    "id": "DIC_kwDOKrJqmc4Cofi5",
+    "name": "Ideas",
+    "description": "Share ideas for new features",
+    "emoji": ":bulb:",
+    "is_answerable": false
+  },
+  "labels": [],
+  "comments": [],
+  "answer": null,
+  "answer_chosen_at": null,
+  "state_reason": null,
+  "reactions": [
+    {
+      "content": "THUMBS_UP",
+      "total_count": 0,
+      "users": []
+    },
+    {
+      "content": "THUMBS_DOWN",
+      "total_count": 0,
+      "users": []
+    },
+    {
+      "content": "LAUGH",
+      "total_count": 0,
+      "users": []
+    },
+    {
+      "content": "HOORAY",
+      "total_count": 0,
+      "users": []
+    },
+    {
+      "content": "CONFUSED",
+      "total_count": 0,
+      "users": []
+    },
+    {
+      "content": "HEART",
+      "total_count": 0,
+      "users": []
+    },
+    {
+      "content": "ROCKET",
+      "total_count": 0,
+      "users": []
+    },
+    {
+      "content": "EYES",
+      "total_count": 0,
+      "users": []
+    }
+  ],
+  "upvote_count": 1
+}
